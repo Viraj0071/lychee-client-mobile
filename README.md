@@ -1,4 +1,13 @@
-<h1 align="center">Lychee Client Mobile (Android)</h1>
+<div align="center">
+
+# Lychee Client Mobile (Android)
+
+[![Client Website](https://img.shields.io/badge/Website-client.lycheemc.fun-E11D48?style=flat-square)](https://client.lycheemc.fun)
+[![APK Releases](https://img.shields.io/badge/Releases-Latest%20APK-171A23?style=flat-square)](https://github.com/Viraj0071/lychee-client-mobile/releases/latest)
+[![License](https://img.shields.io/badge/License-LGPLv3-171A23?style=flat-square)](./LICENSE)
+[![LycheeMC](https://img.shields.io/badge/Server-play.lycheemc.fun-10B981?style=flat-square)](https://www.lycheemc.fun)
+
+</div>
 
 **Lychee Client Mobile** is the Android edition of **Lychee Client**, enabling **Minecraft: Java Edition** gameplay on Android devices with customizable on-screen touch controls, Fabric/Forge/NeoForge mod support, offline and Microsoft authentication, and **LycheeMC (`play.lycheemc.fun`)** pinned in your Multiplayer server list.
 
